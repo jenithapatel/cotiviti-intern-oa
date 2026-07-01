@@ -25,9 +25,9 @@ This repository contains all four deliverables for the Cotiviti Online Assessmen
 
 ## POC - Running the Notebook
 
-1. Open `Cotiviti_Hackathon_POC.ipynb` in [Google Colab](https://colab.research.google.com/)
+1. Open `Cotiviti_Hackathon_POC.ipynb` in [Google Colab](https://colab.research.google.com/drive/1nAqRwymTaITyODtDZMBKdM0um9KBzmTj?authuser=1#scrollTo=vz6yWoah0GQN) 
 2. Run all cells (`Runtime → Run all`)
-3. Click the Gradio link that appears to launch the interactive UI
+3. Try using the interactive UI.
 
 No API keys or external services required - all capabilities use first-principles Python.
 
